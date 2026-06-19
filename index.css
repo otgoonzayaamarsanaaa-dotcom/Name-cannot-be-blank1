@@ -1,0 +1,569 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.body{
+    font-style: unset;
+}
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-section {
+    width: 1440px;
+    height: 773px;
+    background-image: url("./HeroImage\ \(2\).jpg");
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar {
+    width: 1440px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 118px;
+    padding-right: 118px;
+    align-items: center;
+
+}
+
+.navbar-items {
+    display: flex;
+    width: 392px;
+    height: 22px;
+    gap: 24px;
+    color: #fff;
+
+}
+
+.en {
+    border-radius: 50%;
+    background-color: #fff;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 69px;
+}
+
+.puremagic {
+    font-weight: 400;
+    font-size: 80px;
+}
+
+.awaits {
+    font-weight: 400;
+    font-size: 250px;
+}
+
+.year {
+    font-weight: 800;
+    font-size: 64px;
+}
+
+.locations {
+    display: flex;
+    justify-content: center;
+    background-image: url(./Location\ image\ \(1\).jpg);
+    height: 500px;
+    width: 1440px;
+}
+.zurag{
+   display: flex;
+   align-items: center;
+   
+   gap: 40px;
+   padding-top: 65px;
+
+}
+.neg{
+    background-image: url(./1.jpg);
+    width: 275px;
+    height: 370px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 40px;
+    box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+}
+.hoyr{
+    background-image: url(./2\ \(1\).jpg);
+    width: 275px;
+    height: 370px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 40px;
+    box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+}
+
+.gurav{
+    background-image: url(./3\ \(1\).jpg);
+    width: 275px;
+    height: 370px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 40px;
+    box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+}
+
+.duruv{
+    background-image: url(./4\ \(2\).jpg);
+    width: 275px;
+    height: 370px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 40px;
+    box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+}
+
+.map{
+    background-image: url(./Roadmap\ image\ \(1\).jpg);
+    height: 902px;
+    width: 1440px;
+    background-size: cover;
+}
+.maptext{
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    font-size: 40px ;
+
+}
+.maptextt{
+    margin-top: 2px;
+    display: flex;
+    justify-content: center;
+}
+.gazar{
+    margin-top: 59px;
+    margin-left: 121px;
+    width: 1200px;
+    height: 640px;
+    display: flex;
+}
+.left{
+    width: 523px;
+    height: 640px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.one{
+    width: 513px;
+    height: 112px;
+    background-color: #eee9d9;
+    border-radius: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.two{
+    width: 513px;
+    height: 112px;
+    background-color:  rgba(139, 184, 193, 0.80);
+    border-radius: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.three{
+    width: 513px;
+    height: 112px;
+    background-color: rgba(170, 216, 215, 0.80);
+    border-radius: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.four{
+    width: 513px;
+    height: 112px;
+    background-color: rgba(139, 192, 189, 0.80);
+    border-radius: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.five{
+    width: 513px;
+    height: 112px;
+    background-color: rgba(151, 204, 224, 0.80);;
+    border-radius: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Sukhbaatarsquare{
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 30px;
+}
+.jijigneg{
+    display: flex;
+    margin-left: 30px;
+    gap: 12px;
+    margin-top: 4px;
+}
+.dayone{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #F7F6F3;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Amarbaysgalantmonastery{
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 30px;
+}
+.jijighoyr{
+    display: flex;
+    margin-left: 30px;
+    gap: 12px;
+    margin-top: 4px;
+}
+.daytwo{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #f7f6f3;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Khorgiintogoo{
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 30px;
+}
+.jijiggurav{
+    display: flex;
+    margin-left: 30px;
+    gap: 12px;
+    margin-top: 4px;
+}
+.daythree{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #F7F6F3;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.erkhiintsagaanlake{
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 30px;
+}
+.jijigduruv{
+    display: flex;
+    margin-left: 30px;
+    gap: 12px;
+    margin-top: 4px;
+}
+.dayfour{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #F7F6F3;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Khuvsgullake{
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 30px;
+}
+.jijigtav{
+    display: flex;
+    margin-left: 30px;
+    gap: 12px;
+    margin-top: 4px;
+}
+.dayfive{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #F7F6F3;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.payment{
+    background-image: url(./Price&Footer\ image.jpg);
+    width: 1440px;
+    height: 1120px;
+}
+.pricingtext{
+    width: 1440px;
+    margin-top: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.pricing{
+    font-size: 42px;
+    font-weight: 600;
+}
+.choose{
+    font-size: 20px;
+    font-weight: 500;
+}
+.pricebox{
+    width: 1324px;
+    height: 527px;
+    margin-top: 79px;
+    margin-left: 58px;
+    margin-right: 58px;
+    display: flex;
+    gap: 24px;
+
+}
+
+.boxone{
+     width: 384px;
+     height: 537px;
+     margin-left: 124px;
+     background-color: #fafbfc;
+     border-radius: 40px;
+}
+.boxtwo{
+     width: 384px;
+     height: 537px;
+     background-color: #fafbfc;
+     border-radius: 40px;
+}
+.boxthree{
+    width: 384px;
+     height: 537px;
+     background-color: #fafbfc;
+     border-radius: 40px;
+}
+.boxtop{
+    margin-top: 32px;
+    margin-left: 34px;
+    width: 336px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    gap: 16px; 
+    margin-bottom: 24px;
+}
+.une{
+    font-size: 40px;
+    font-weight: 600;
+}
+.boxmid{
+    width: 290px;
+    height: 336px;
+    margin-top: 12px;   
+    margin-left: 24px;
+}
+.EssentialsCovered{
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+.boxbot{
+    height: 180px;
+    width: 336px;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+}
+.Includes{
+    margin-left: 24px;
+    
+}
+
+
+.yi{
+    background-image: url(./11111.png);
+    width: 245px;
+    height: 245px;
+    background-size: cover;
+    position: absolute;
+    top: 124px;
+    left: 1032px;
+    display: none;
+}
+
+.one:hover ~ .yi {
+    display: block;
+}
+.er{
+    background-image: url(./Frame\ 176\ \(1\).jpg);
+    width: 245px;
+    height: 245px;
+    background-size: cover;
+    position: absolute;
+    top: 86px;
+    left: 819px;
+    display: none;
+}
+
+.two:hover ~ .er {
+    display: block;
+}
+.san{
+    background-image: url(./Frame\ 177.jpg);
+    width: 245px;
+    height: 245px;
+    background-size: cover;
+    position: absolute;
+    top: 76px;
+    left: 703px;
+    display: none;
+}
+
+.three:hover ~ .san {
+    display: block;
+}
+.si{
+    background-image: url(./);
+    width: 245px;
+    height: 245px;
+    background-size: cover;
+    position: absolute;
+    top: 119px;
+    left: 645px;
+    display: none;
+}
+
+.four:hover ~ .si {
+    display: block;
+}
+.wu{
+    background-image: url(./Frame\ 179.png);
+    width: 245px;
+    height: 245px;
+    background-size: cover;
+    position: absolute;
+    top: 329px;
+    left: 1032px;
+    display: none;
+}
+
+.five:hover ~ .wu {
+    display: block;
+}
+.one:hover {
+    border: 4px solid white;
+}
+.two:hover {
+    border: 4px solid white;
+}
+.three:hover {
+    border: 4px solid white;
+}
+.four:hover {
+    border: 4px solid white;
+}
+.five:hover {
+    border: 4px solid white;
+}
+.tovchluurneg{
+    width: 336px;
+    height: 48px;
+    margin-top: 32px;
+    margin-left: 24px;
+    background-color: #A1D1E2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 24px;
+}
+.doodtal{
+    width: 1200px;
+    height: 44px;
+    margin-top: 180px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.facebook{
+    width: 167px;
+    height: 44px;
+    background-color: #fafbfc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 22px; 
+    font-size: 18px;
+    font-weight: 700;
+    color: #6972b5;
+}
+.insta{
+     width: 167px;
+    height: 44px;
+    background-color: #fafbfc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 22px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #6972b5;
+}
+.Icon{
+    display: flex;
+    gap: 20px;
+        width: 50px;
+    height: 50px;
+
+}
+.logo2{
+    display: flex;
+    justify-content: end;
+    width: 50px;
+    height: 50px;
+}   
